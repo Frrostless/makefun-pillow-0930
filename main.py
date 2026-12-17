@@ -6,12 +6,12 @@ period), to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and
 prints it. The line was picked from a 30-candidate pool across
 eight premise clusters; five finalists are committed as successive
 revisions, champion last. Scaffold revision; finalist lines follow
-in successive commits. This revision: 4, neck and ear complaint.
+in successive commits. This revision: 5, champion, fourteen times since Tuesday.
 """
 
 import os
 
-LINE = "Your neck filed a complaint, your ear seconded it, and somehow I am the one getting punched into shape."
+LINE = "You told your sister you were 'over him' at dinner; you have said his name into me 14 times since Tuesday."
 
 
 def main() -> None:
