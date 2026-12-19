@@ -6,12 +6,17 @@ period), to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and
 prints it. The line was picked from a 30-candidate pool across
 eight premise clusters; five finalists are committed as successive
 revisions, champion last. Scaffold revision; finalist lines follow
-in successive commits. This revision: 5, champion, fourteen times since Tuesday.
+in successive commits. Revision 6 is a final-window draft written
+after the champion collapsed from R1 #30/6405 to R2 #874/8865:
+an orthogonal premise (jealousy of a weighted blanket) replaces
+the witness-evidence line so the final round judges a fresh entry
+instead of keeping the screened score. This revision: 6, final
+window, weighted blanket.
 """
 
 import os
 
-LINE = "You told your sister you were 'over him' at dinner; you have said his name into me 14 times since Tuesday."
+LINE = "You bought a weighted blanket to feel held; I have held your head for a decade and got punched for it."
 
 
 def main() -> None:
